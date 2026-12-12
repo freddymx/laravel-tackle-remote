@@ -1,32 +1,32 @@
 {
-    "name": "jordandalton/laravel-tackle-remote",
+    "name": "freddymx/laravel-tackle-remote",
     "description": "A browser UI for Laravel Tackle — drive your in-app AI coding agent from any device, including your phone.",
     "type": "library",
     "license": "MIT",
-    "keywords": [
-        "laravel",
-        "ai",
-        "coding-assistant",
-        "tackle",
-        "mobile"
-    ],
+    "keywords": ["laravel", "ai", "coding-assistant", "tackle", "mobile"],
     "authors": [
         {
+            "name": "Alfredo Pineda",
+            "email": "freddy@canariasnetworks.com",
+            "role": "Maintainer"
+        },
+        {
             "name": "Jordan Dalton",
-            "email": "jordan.dalton@ymail.com"
+            "email": "jordan.dalton@ymail.com",
+            "role": "Original author"
         }
     ],
     "require": {
-        "php": "^8.3",
-        "jordandalton/laravel-tackle": "^1.22",
-        "laravel/framework": "^12.0 || ^13.0",
+        "php": "^8.4",
+        "freddymx/laravel-tackle": "^2.0",
+        "laravel/framework": "^12.62 || ^13.15",
         "spatie/laravel-package-tools": "^1.16",
         "chillerlan/php-qrcode": "^5.0"
     },
     "require-dev": {
-        "pestphp/pest": "^3.0",
-        "pestphp/pest-plugin-laravel": "^3.0",
-        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^5.0",
+        "pestphp/pest-plugin-laravel": "^5.0",
+        "orchestra/testbench": "^11.0",
         "laravel/pint": "^1.0"
     },
     "autoload": {
@@ -45,9 +45,7 @@
     },
     "extra": {
         "laravel": {
-            "providers": [
-                "TackleRemote\\TackleRemoteServiceProvider"
-            ]
+            "providers": ["TackleRemote\\TackleRemoteServiceProvider"]
         }
     },
     "config": {
@@ -55,5 +53,10 @@
             "pestphp/pest-plugin": true
         }
     },
-    "minimum-stability": "stable"
+    "minimum-stability": "stable",
+    "support": {
+        "issues": "https://github.com/freddymx/laravel-tackle-remote/issues",
+        "source": "https://github.com/freddymx/laravel-tackle-remote"
+    },
+    "homepage": "https://github.com/freddymx/laravel-tackle-remote"
 }

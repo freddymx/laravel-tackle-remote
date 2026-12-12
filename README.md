@@ -1,8 +1,8 @@
 # Laravel Tackle Remote
 
-**A browser UI for [Laravel Tackle](https://github.com/JordanDalton/laravel-tackle) — drive your in-app AI coding agent from any device, including your phone.**
+**A browser UI for [Laravel Tackle](https://github.com/freddymx/laravel-tackle) — drive your in-app AI coding agent from any device, including your phone.**
 
-> 📚 **Full documentation: [tackle.jordandalton.com](https://tackle.jordandalton.com/integrations/remote)**
+> 📚 **Full documentation: [the harness documentation](https://github.com/freddymx/laravel-tackle)**
 
 ```bash
 php artisan tackle:remote --host=0.0.0.0
@@ -25,8 +25,8 @@ scan it with the Tackle mobile app. Opening the preview does not consume the
 single-use pairing code.
 
 It is the same harness as `ai:code` — same agent, same tools, same safety
-layer (protected paths, allowlists, budget, [hooks](https://github.com/JordanDalton/laravel-tackle#hooks),
-[subagents](https://github.com/JordanDalton/laravel-tackle#subagents)), same
+layer (protected paths, allowlists, budget, [hooks](https://github.com/freddymx/laravel-tackle#hooks),
+[subagents](https://github.com/freddymx/laravel-tackle#subagents)), same
 persistent sessions. Only the terminal is replaced by a web page.
 
 ## Installation
@@ -40,18 +40,18 @@ php artisan tackle:install remote
 Or via Composer directly:
 
 ```bash
-composer require jordandalton/laravel-tackle-remote --dev
+composer require freddymx/laravel-tackle-remote --dev
 php artisan vendor:publish --tag=tackle-remote-config   # optional
 ```
 
-Requires `jordandalton/laravel-tackle` ^1.22 and its configuration
+Requires `freddymx/laravel-tackle` ^2.0 and its configuration
 (provider API key, etc.).
 
 For a production Tackler connector, install the package as a production
 dependency so Forge's `composer install --no-dev` keeps the command:
 
 ```bash
-composer require jordandalton/laravel-tackle-remote
+composer require freddymx/laravel-tackle-remote
 ```
 
 ## Tackler connector
@@ -240,8 +240,16 @@ To develop against a local checkout of core Tackle:
 
 ```bash
 composer config repositories.tackle path ../tackle
-composer require "jordandalton/laravel-tackle:@dev"
+composer require "freddymx/laravel-tackle:@dev"
 ```
+
+## Attribution
+
+This package is a fork of
+[jordandalton/laravel-tackle-remote](https://github.com/JordanDalton/laravel-tackle-remote),
+by Jordan Dalton, under the same MIT licence. It targets the
+[freddymx/laravel-tackle](https://github.com/freddymx/laravel-tackle) fork of
+the harness it extends.
 
 ## License
 
